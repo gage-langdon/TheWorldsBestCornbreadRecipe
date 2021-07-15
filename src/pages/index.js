@@ -121,7 +121,7 @@ const IndexPage = () => {
           justifyContent: 'center',
           height: '60px'
         }}>
-          <a href="https://gage-langdon.com" style={{ marginTop: 'auto', textDecoration: 'none', color: 'inherit' }}>gage</a>
+          <a href="https://gage-langdon.com" style={{ marginTop: 'auto', textDecoration: 'none', color: 'inherit', fontSize: '1.2rem' }}>gage</a>
         </div>
       </div>
     </>
