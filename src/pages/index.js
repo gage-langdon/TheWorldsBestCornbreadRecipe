@@ -43,24 +43,24 @@ const Button = ({ text, onClick, selected }) => (
 
 const recipeDairy = (
   <ul>
-    <li>1/2c self-rising corn meal</li>
+    <li>1 1/2c self-rising corn meal</li>
     <li>2 Eggs</li>
     <li>1 Cup Milk</li>
     <li>1/2 Cup Oil (olive or vegetable)</li>
     <li>1 small can Creamed Corn</li>
-    <li>1 or 2 jalapeno peppers</li>
+    <li>1 or 2 jalapeno peppers (diced)</li>
     <li>1c shredded cheese</li>
   </ul>
 )
 
 const recipeNonDairy = (
   <ul>
-    <li>1/2c self-rising corn meal</li>
+    <li>1 1/2c self-rising corn meal</li>
     <li>2 Eggs</li>
     <li>1 Cup unflavored oat or almond Milk</li>
     <li>1/2 Cup Oil (olive or vegetable)</li>
     <li>1 small can Creamed Corn</li>
-    <li>1 or 2 jalapeno peppers</li>
+    <li>1 or 2 jalapeno peppers (diced)</li>
   </ul>
 )
 
