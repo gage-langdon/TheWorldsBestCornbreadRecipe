@@ -93,14 +93,14 @@ const IndexPage = () => {
           <h1 style={{
             marginBottom: '3px',
           }}>World best Cornbread Recipe</h1>
-          <h2 style={{ margin: 0, fontWeight: 'normal', padding: 0, fontSize: '1rem' }}>from the deep south</h2>
           <div style={{
             minHeight: '500px',
             display: 'flex',
             flexDirection: 'column',
-            alignItems: 'center'
+            alignItems: 'center',
+            marginTop: '30px'
           }}>
-            <h2 style={{ marginBottom: '16px' }}>Ingredients</h2>
+            <h2 style={{ marginBottom: '16px', display: 'none' }}>Ingredients</h2>
             <div style={{
               display: 'flex',
             }
@@ -110,7 +110,7 @@ const IndexPage = () => {
             </div>
             <ActiveRecipe />
           </div>
-          <p style={{ textAlign: 'center' }}>Mix all Ingredients. Cook at 350° for 45min in a cast iron skillet</p>
+          <p style={{ textAlign: 'center' }}>Mix all Ingredients. Cook at <b>350°</b> for <b>45min</b> in a cast iron skillet</p>
         </div>
         <div style={{
           position: 'relative',
