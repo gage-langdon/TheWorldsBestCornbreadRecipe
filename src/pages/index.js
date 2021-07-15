@@ -40,7 +40,7 @@ const Button = ({ text, onClick, selected }) => (
 )
 
 const recipeDairy = (
-  <ul >
+  <ul>
     <li>1 1/2c self-rising corn meal</li>
     <li>2 Eggs</li>
     <li>1 Cup Milk</li>
@@ -92,9 +92,10 @@ const IndexPage = () => {
         }}>
           <h1 style={{
             marginBottom: '3px',
+            fontSize: '2.7rem'
           }}>World best Cornbread Recipe</h1>
           <div style={{
-            minHeight: '500px',
+            minHeight: '400px',
             display: 'flex',
             flexDirection: 'column',
             alignItems: 'center',
@@ -118,9 +119,9 @@ const IndexPage = () => {
           width: '100%',
           display: 'flex',
           justifyContent: 'center',
-          marginTop: '60px'
+          height: '60px'
         }}>
-          <a href="https://gage-langdon.com" style={{ textDecoration: 'none', color: 'inherit' }}>gage</a>
+          <a href="https://gage-langdon.com" style={{ marginTop: 'auto', textDecoration: 'none', color: 'inherit' }}>gage</a>
         </div>
       </div>
     </>
