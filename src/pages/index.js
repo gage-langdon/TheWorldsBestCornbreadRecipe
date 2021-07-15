@@ -1,7 +1,6 @@
 import * as React from "react"
 import { useState } from 'react'
 import Helmet from 'react-helmet';
-import Blob from '../images/blob.svg'
 
 const Badge = ({ text }) => {
   return (
@@ -29,7 +28,6 @@ const Button = ({ text, onClick, selected }) => (
       backgroundColor: 'inherit',
       padding: '4px',
       borderRadius: '8px',
-      // borderBottom: selected ? '2px solid #ddbea9' : 'none'
     }}
     onClick={onClick}
   >{text}
@@ -42,12 +40,13 @@ const Button = ({ text, onClick, selected }) => (
 )
 
 const recipeDairy = (
-  <ul>
+  <ul >
     <li>1 1/2c self-rising corn meal</li>
     <li>2 Eggs</li>
     <li>1 Cup Milk</li>
     <li>1/2 Cup Oil (olive or vegetable)</li>
     <li>1 small can Creamed Corn</li>
+    <li>(optional) 1 large onion diced</li>
     <li>1 or 2 jalapeno peppers (diced)</li>
     <li>1c shredded cheese</li>
   </ul>
@@ -60,6 +59,7 @@ const recipeNonDairy = (
     <li>1 Cup unflavored oat or almond Milk</li>
     <li>1/2 Cup Oil (olive or vegetable)</li>
     <li>1 small can Creamed Corn</li>
+    <li>(optional) 1 large onion diced</li>
     <li>1 or 2 jalapeno peppers (diced)</li>
   </ul>
 )
@@ -90,8 +90,10 @@ const IndexPage = () => {
           flexDirection: 'column',
           alignItems: 'center'
         }}>
-          <h1>World best Cornbread Recipe</h1>
-
+          <h1 style={{
+            marginBottom: '3px',
+          }}>World best Cornbread Recipe</h1>
+          <h2 style={{ margin: 0, fontWeight: 'normal', padding: 0, fontSize: '1rem' }}>from the deep south</h2>
           <div style={{
             minHeight: '500px',
             display: 'flex',
@@ -108,10 +110,16 @@ const IndexPage = () => {
             </div>
             <ActiveRecipe />
           </div>
-          <p>Mix all Ingredients. Cook at 350° for 45min</p>
+          <p style={{ textAlign: 'center' }}>Mix all Ingredients. Cook at 350° for 45min in a cast iron skillet</p>
         </div>
-        <div>
-
+        <div style={{
+          position: 'relative',
+          bottom: 0,
+          width: '100%',
+          display: 'flex',
+          marginTop: '60px'
+        }}>
+          <a href="https://gage-langdon.com" style={{ marginLeft: 'auto', textDecoration: 'none', color: 'inherit' }}>gage</a>
         </div>
       </div>
     </>
