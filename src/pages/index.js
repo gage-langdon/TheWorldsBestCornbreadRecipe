@@ -96,7 +96,7 @@ const IndexPage = () => {
             </div> */}
             <Ingredients />
           </div>
-          <p style={{ textAlign: 'center' }}>Mix all Ingredients. Cook at <b>350°</b> for <b>45min</b> in a cast iron skillet</p>
+          <p style={{ textAlign: 'center' }}>Mix all Ingredients. Bake at <b>350°</b> for <b>45min</b> in a cast iron skillet</p>
         </div>
         <div style={{
           position: 'relative',
