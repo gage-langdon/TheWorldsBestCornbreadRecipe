@@ -2,21 +2,6 @@ import * as React from "react"
 import { useState } from 'react'
 import Helmet from 'react-helmet';
 
-const Badge = ({ text }) => {
-  return (
-    <div style={{
-      display: 'inline',
-      height: '20px',
-      backgroundColor: '#ddbea9',
-      padding: '4px',
-      borderRadius: '8px',
-      margin: '7px',
-    }}>
-      {text}
-    </div>
-  )
-}
-
 const Button = ({ text, onClick, selected }) => (
   <button
     style={{
@@ -39,39 +24,39 @@ const Button = ({ text, onClick, selected }) => (
 
 )
 
-const recipeDairy = (
-  <ul>
-    <li>1 1/2c self-rising corn meal</li>
-    <li>2 Eggs</li>
-    <li>1 Cup Milk</li>
-    <li>1/2 Cup Oil (olive or vegetable)</li>
-    <li>1 small can Creamed Corn</li>
-    <li>(optional) 1 large onion diced</li>
+const Ingredients = () => (
+  <ul style={{margin: 0, padding: 0}}>
+    <li>1 1/2 cups self-rising corn meal</li>
+    <li>2 eggs</li>
+    <li>1 cup milk</li>
+    <li>1/2 cup vegetable oil</li>
+    <li>1 small can creamed corn</li>
+    <li>1 large onion (diced)</li>
     <li>1 or 2 jalapeno peppers (diced)</li>
-    <li>1c shredded cheese</li>
+    <li>1 cup shredded cheese</li>
   </ul>
 )
 
-const recipeNonDairy = (
-  <ul>
-    <li>1 1/2c self-rising corn meal</li>
-    <li>2 Eggs</li>
-    <li>1 Cup unflavored oat or almond Milk</li>
-    <li>1/2 Cup Oil (olive or vegetable)</li>
-    <li>1 small can Creamed Corn</li>
-    <li>(optional) 1 large onion diced</li>
-    <li>1 or 2 jalapeno peppers (diced)</li>
-  </ul>
-)
+// const recipeNonDairy = (
+//   <ul>
+//     <li>1 1/2c self-rising corn meal</li>
+//     <li>2 Eggs</li>
+//     <li>1 Cup unflavored oat or almond Milk</li>
+//     <li>1/2 Cup Vegetable Oil</li>
+//     <li>1 small can Creamed Corn</li>
+//     <li>(optional) 1 large onion diced</li>
+//     <li>1 or 2 jalapeno peppers (diced)</li>
+//   </ul>
+// )
 
 const IndexPage = () => {
 
-  const [showNonDairy, setShowNonDairy] = useState(false);
+  // const [showNonDairy, setShowNonDairy] = useState(false);
 
-  const ActiveRecipe = () => {
-    if (showNonDairy) return recipeNonDairy;
-    return recipeDairy;
-  }
+  // const ActiveRecipe = () => {
+  //   if (showNonDairy) return recipeNonDairy;
+  //   return recipeDairy;
+  // }
 
   return (
     <>
@@ -92,24 +77,24 @@ const IndexPage = () => {
         }}>
           <h1 style={{
             marginBottom: '3px',
-            fontSize: '2.7rem'
-          }}>World best Cornbread Recipe</h1>
+            fontSize: '2.4rem'
+          }}>World's best Cornbread Recipe</h1>
           <div style={{
-            minHeight: '400px',
+            minHeight: '350px',
             display: 'flex',
             flexDirection: 'column',
             alignItems: 'center',
             marginTop: '30px'
           }}>
             <h2 style={{ marginBottom: '16px', display: 'none' }}>Ingredients</h2>
-            <div style={{
+            {/* <div style={{
               display: 'flex',
             }
             }>
               <Button text="Dairy" selected={!showNonDairy} onClick={() => setShowNonDairy(false)} />
               <Button text="Non-Dairy" selected={showNonDairy} onClick={() => setShowNonDairy(true)} />
-            </div>
-            <ActiveRecipe />
+            </div> */}
+            <Ingredients />
           </div>
           <p style={{ textAlign: 'center' }}>Mix all Ingredients. Cook at <b>350°</b> for <b>45min</b> in a cast iron skillet</p>
         </div>
@@ -121,7 +106,7 @@ const IndexPage = () => {
           justifyContent: 'center',
           height: '60px'
         }}>
-          <a href="https://gage-langdon.com" style={{ marginTop: 'auto', textDecoration: 'none', color: 'inherit' }}>gage</a>
+          <a href="https://www.hayesfuneralhome.net/obituary/deborah-harrell" style={{ fontSize: '21px', marginTop: 'auto', textDecoration: 'none',  color: 'inherit' }}>In memory of Deborah Lynn Harrell</a>
         </div>
       </div>
     </>
